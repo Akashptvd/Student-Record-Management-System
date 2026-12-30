@@ -1,0 +1,5 @@
+Name: Rahul, Marks: [80.0, 90.0, 70.0], Average: 80.00
+Name: Aswin, Marks: [60.0, 70.0, 90.0], Average: 73.33
+Name: Vikram, Marks: [58.0, 80.0, 90.0], Average: 76.00
+Name: Vivek, Marks: [75.0, 53.0, 60.0], Average: 62.67
+Name: Hari, Marks: [20.0, 40.0, 30.0], Average: 30.00
